@@ -1,0 +1,15 @@
+# Virtual Environments (You have two in your folder!)
+venv/
+.venv/
+
+# Ignore heavy YOLO model weights
+*.weights
+*.pt
+*.pth
+models/
+
+# Ignore media, outputs, and cache
+media/
+runs/
+__pycache__/
+output.csv
